@@ -1,5 +1,9 @@
 # practice-qt 리포지토리 설명
 
+## 0. 참조 문서
+
+[https://github.com/mrkuko/raspberry-pi-4-tft-ili9488](https://github.com/mrkuko/raspberry-pi-4-tft-ili9488)
+
 ## 1. 개요
 
 라즈베리파이 5 환경에서 Qt/C++ 기반의 간단한 테스트 애플리케이션을 만들고, Raspberry Pi 5에 연결된 SPI LCD에 출력하는 프로젝트입니다.
